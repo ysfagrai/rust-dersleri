@@ -1,0 +1,28 @@
+# Build artifacts
+target/
+
+# Version control
+.git
+.gitignore
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+**/*.rs.bk
+
+# Docker files (prevent recursive context)
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Archon workspace files
+.archon/
