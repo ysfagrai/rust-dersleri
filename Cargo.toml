@@ -1,0 +1,7 @@
+[package]
+name = "rust-dersleri"
+version = "0.1.0"
+edition = "2021"
+description = "Rust programlama dili dersleri ve örnekleri"
+
+[dependencies]
